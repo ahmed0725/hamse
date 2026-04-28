@@ -1,0 +1,153 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .cf-page {
+    @apply min-h-screen bg-slate-100 text-slate-950;
+  }
+
+  .cf-app {
+    @apply min-h-screen md:grid md:grid-cols-[260px_1fr];
+  }
+
+  .cf-sidebar {
+    @apply hidden border-r border-slate-300 bg-slate-950 text-slate-100 md:block;
+  }
+
+  .cf-sidebar-inner {
+    @apply sticky top-0 h-screen overflow-y-auto p-4;
+  }
+
+  .cf-main {
+    @apply min-w-0;
+  }
+
+  .cf-topbar {
+    @apply border-b border-slate-300 bg-white;
+  }
+
+  .cf-topbar-inner {
+    @apply mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8;
+  }
+
+  .cf-container {
+    @apply mx-auto max-w-7xl px-4 py-4 sm:px-6 lg:px-8;
+  }
+
+  .cf-nav-group {
+    @apply mb-4;
+  }
+
+  .cf-nav-title {
+    @apply mb-1 px-3 text-xs font-semibold uppercase tracking-wide text-slate-400;
+  }
+
+  .cf-nav-link {
+    @apply block rounded-lg px-3 py-2 text-sm text-slate-200 hover:bg-slate-800 hover:text-white;
+  }
+
+  .cf-nav-link-active {
+    @apply bg-emerald-500 font-semibold text-slate-950;
+  }
+
+  .cf-card {
+    @apply rounded-xl border border-slate-300 bg-white shadow;
+  }
+
+  .cf-card-body {
+    @apply p-4 md:p-5;
+  }
+
+  .cf-input {
+    @apply w-full rounded-lg border border-slate-400 bg-white px-3 py-2 text-sm text-slate-900 outline-none focus:border-emerald-600 focus:ring-2 focus:ring-emerald-300;
+  }
+
+  .cf-select {
+    @apply w-full rounded-lg border border-slate-400 bg-white px-3 py-2 text-sm text-slate-900 outline-none focus:border-emerald-600 focus:ring-2 focus:ring-emerald-300;
+  }
+
+  .cf-label {
+    @apply mb-1 block text-sm font-semibold text-slate-800;
+  }
+
+  .cf-btn {
+    @apply inline-flex items-center justify-center rounded-lg px-4 py-2 text-sm font-medium transition-colors;
+  }
+
+  .cf-btn-primary {
+    @apply cf-btn bg-emerald-700 text-white hover:bg-emerald-800;
+  }
+
+  .cf-btn-success {
+    @apply cf-btn bg-emerald-600 text-white hover:bg-emerald-700;
+  }
+
+  .cf-btn-danger {
+    @apply cf-btn bg-rose-600 text-white hover:bg-rose-700;
+  }
+
+  .cf-btn-secondary {
+    @apply cf-btn bg-slate-600 text-white hover:bg-slate-700;
+  }
+
+  .cf-btn-outline {
+    @apply cf-btn border border-slate-400 bg-white text-slate-800 hover:bg-slate-100;
+  }
+
+  .cf-alert-ok {
+    @apply mb-4 rounded-lg border border-emerald-400 bg-emerald-100 px-4 py-3 text-sm text-emerald-900;
+  }
+
+  .cf-alert-error {
+    @apply mb-4 rounded-lg border border-rose-400 bg-rose-100 px-4 py-3 text-sm text-rose-900;
+  }
+
+  .cf-table-wrap {
+    @apply overflow-x-auto rounded-lg border border-slate-300;
+  }
+
+  .cf-table {
+    @apply min-w-full divide-y divide-slate-200 text-sm;
+  }
+
+  .cf-table th {
+    @apply bg-slate-200 px-3 py-2 text-left font-semibold text-slate-800;
+  }
+
+  .cf-table td {
+    @apply px-3 py-2 text-slate-800;
+  }
+
+  .cf-table tr {
+    @apply border-t border-slate-200;
+  }
+
+  .cf-page-title {
+    @apply text-xl font-semibold tracking-tight text-slate-900;
+  }
+
+  .cf-page-subtitle {
+    @apply mt-1 text-sm text-slate-600;
+  }
+
+  .cf-stat-card {
+    @apply rounded-xl border border-slate-300 bg-white p-4 shadow;
+  }
+
+  .cf-stat-label {
+    @apply text-sm font-medium text-slate-700;
+  }
+
+  .cf-stat-value {
+    @apply mt-1 text-3xl font-bold text-slate-950;
+  }
+
+  .cf-section-title {
+    @apply text-base font-semibold text-slate-900;
+  }
+
+  .cf-help {
+    @apply text-xs text-slate-600;
+  }
+}

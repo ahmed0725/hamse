@@ -1,0 +1,16 @@
+node_modules/
+uploads/
+backups/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Local env files
+.env
+*.local
