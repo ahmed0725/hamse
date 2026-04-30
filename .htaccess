@@ -1,0 +1,9 @@
+Options -Indexes
+
+<FilesMatch "^(schema\.sql|smoke_check\.php|package\.json|package-lock\.json|postcss\.config\.js|tailwind\.config\.js)$">
+    Require all denied
+</FilesMatch>
+
+<FilesMatch "\.(env|ini|log|sql)$">
+    Require all denied
+</FilesMatch>
